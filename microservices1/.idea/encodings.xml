@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/../apiGateWay/apiGateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../configServer/configServer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/userService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../microservices2/hotelService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../microservices3/ratingService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../serviceRegistry/serviceRegistry/src/main/java" charset="UTF-8" />
+  </component>
+</project>
