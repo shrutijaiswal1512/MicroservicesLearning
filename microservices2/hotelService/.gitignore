@@ -31,3 +31,21 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+# Ignore environment files in all microservices
+**/.env
+**/.env.*
+!**/.env.example
+
+# Ignore build output
+**/target/
+
+# Ignore IDE files
+.idea/
+**/.idea/
+*.iml
+
+# Ignore logs
+*.log
+
